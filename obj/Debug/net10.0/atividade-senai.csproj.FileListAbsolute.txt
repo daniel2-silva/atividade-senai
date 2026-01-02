@@ -1,0 +1,14 @@
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\atividade-senai.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\atividade-senai.AssemblyInfoInputs.cache
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\atividade-senai.AssemblyInfo.cs
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\atividade-senai.csproj.CoreCompileInputs.cache
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\bin\Debug\net10.0\atividade-senai.exe
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\bin\Debug\net10.0\atividade-senai.deps.json
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\bin\Debug\net10.0\atividade-senai.runtimeconfig.json
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\bin\Debug\net10.0\atividade-senai.dll
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\bin\Debug\net10.0\atividade-senai.pdb
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\atividade-senai.dll
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\refint\atividade-senai.dll
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\atividade-senai.pdb
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\atividade-senai.genruntimeconfig.cache
+C:\Users\Philco\Documents\estudos\_Senai\atividade-senai\obj\Debug\net10.0\ref\atividade-senai.dll
